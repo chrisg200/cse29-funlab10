@@ -24,7 +24,7 @@ Basketball is my **favorite sport**.
 ## NBA Website
 [Visit the NBA website](https://www.nba.com/)
 
-![Basketball](https://upload.wikimedia.org/wikipedia/commons/7/7a/Basketball.png)
+![NBA Logo](https://cdn.nba.com/logos/leagues/logo-nba.svg)
 
 
 ## Basketball Scoring
